@@ -206,7 +206,7 @@ section { padding-block: clamp(48px, 8vw, 96px); }
 .site .what { color: var(--muted); font-size: .94rem; }
 .site .row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 6px; }
 .tag { font-family: var(--mono); font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); }
-.tag.wp { color: var(--c); border-color: rgba(0,180,230,.5); } .tag.shopify { color: var(--y); border-color: rgba(255,212,0,.5); }
+.tag.wp { color: var(--c); border-color: rgba(0,180,230,.5); } .tag.shopify { color: var(--y); border-color: rgba(255,212,0,.5); } .tag.custom { color: var(--m); border-color: rgba(255,45,149,.5); }
 .go { font-family: var(--mono); color: #fff; }
 @media (max-width: 900px) { .sites { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .sites { grid-template-columns: 1fr; } }
@@ -500,7 +500,7 @@ img, svg, canvas, video { max-width: 100%; }
     <div class="fl" style="--x: 4%; --y: 12%; --d: 26"><div class="in"><div class="dots"><i></i><i></i><i></i><i></i></div><b>Logos</b><small>Brand marks</small></div></div>
     <div class="fl" style="--x: auto; --y: 8%; right: 4%; --d: 18"><div class="in"><div class="dots"><i></i><i></i><i></i><i></i></div><b>Print-ready</b><small>Bleed · Trim · CMYK</small></div></div>
     <div class="fl hide-s" style="--x: 6%; --y: 44%; --d: 34"><div class="in"><b>Posters</b><small>Flyers · Offers</small></div></div>
-    <div class="fl hide-s" style="--x: auto; --y: 40%; right: 5%; --d: 30"><div class="in"><b>11 sites</b><small>WordPress · Shopify</small></div></div>
+    <div class="fl hide-s" style="--x: auto; --y: 40%; right: 5%; --d: 30"><div class="in"><b>13 sites</b><small>WordPress · Shopify · Custom</small></div></div>
   </div>
 
   <div class="hero-low">
@@ -515,7 +515,7 @@ img, svg, canvas, video { max-width: 100%; }
     <div class="stats">
       <div class="stat"><b>7+</b><span class="mono">Years</span></div>
       <div class="stat"><b>200+</b><span class="mono">Designs</span></div>
-      <div class="stat"><b>11</b><span class="mono">Websites</span></div>
+      <div class="stat"><b>13</b><span class="mono">Websites</span></div>
     </div>
   </div>
 </main>
@@ -730,12 +730,13 @@ img, svg, canvas, video { max-width: 100%; }
 <section id="websites" style="padding-top:0">
   <div class="sec-head">
     <h2 class="ext">Websites</h2>
-    <p>Eleven sites for clients in the UAE, Saudi Arabia, Pakistan and the US. Each link opens in a new tab.</p>
+    <p>Thirteen sites for clients in the UAE, Saudi Arabia, Pakistan and the US. Each link opens in a new tab.</p>
   </div>
   <div class="filters" role="group" aria-label="Filter by platform">
-    <button class="chip" type="button" data-filter="all" aria-pressed="true">All 11</button>
-    <button class="chip" type="button" data-filter="wp" aria-pressed="false">WordPress 9</button>
+    <button class="chip" type="button" data-filter="all" aria-pressed="true">All 13</button>
+    <button class="chip" type="button" data-filter="wp" aria-pressed="false">WordPress 10</button>
     <button class="chip" type="button" data-filter="shopify" aria-pressed="false">Shopify 2</button>
+    <button class="chip" type="button" data-filter="custom" aria-pressed="false">Custom 1</button>
   </div>
   <ul class="sites" id="sites">
     <li class="site" data-p="wp"><a data-tilt href="https://casaskyline.com" target="_blank" rel="noopener"><div class="art" style="--h:215"><div class="bar"><i></i><i></i><i></i><span class="url">casaskyline.com</span></div><div class="hdr"><b class="lg">Casa Skyline</b><span class="navs"><em>Services</em><em>BIM</em><em>Solar</em><em>Projects</em><em>About</em><em>Contact</em></span></div><div class="hero"><span class="hl">Creating Landmarks, Inspiring Living</span><span class="hb">Get in touch</span></div></div><div class="body"><span class="dom">casaskyline.com</span><span class="what">Building contractor in the UAE: general contracting, fit-out and maintenance.</span><div class="row"><span class="tag wp">WordPress</span><span class="go">Visit ↗</span></div></div></a></li>
@@ -749,6 +750,8 @@ img, svg, canvas, video { max-width: 100%; }
     <li class="site" data-p="wp"><a data-tilt href="https://bestmeatzone.com/" target="_blank" rel="noopener"><div class="art" style="--h:5"><div class="bar"><i></i><i></i><i></i><span class="url">bestmeatzone.com</span></div><div class="hdr"><b class="lg">Best Meat Zone</b><span class="navs"></span></div><div class="hero"><span class="hl hl-only">Best Meat Zone</span></div></div><div class="body"><span class="dom">bestmeatzone.com</span><span class="what">Launch page for Best Meat Zone UAE.</span><div class="row"><span class="tag wp">WordPress</span><span class="go">Visit ↗</span></div></div></a></li>
     <li class="site" data-p="shopify"><a data-tilt href="https://maztronicss.net" target="_blank" rel="noopener"><div class="art" style="--h:145"><div class="bar"><i></i><i></i><i></i><span class="url">maztronicss.net</span></div><div class="hdr"><b class="lg">Maztronics</b><span class="navs"></span></div><div class="hero"><span class="hl hl-only">Maztronics</span></div></div><div class="body"><span class="dom">maztronicss.net</span><span class="what">Online store for Maztronics.</span><div class="row"><span class="tag shopify">Shopify</span><span class="go">Visit ↗</span></div></div></a></li>
     <li class="site" data-p="shopify"><a data-tilt href="https://flamepakistan.com" target="_blank" rel="noopener"><div class="art" style="--h:15"><div class="bar"><i></i><i></i><i></i><span class="url">flamepakistan.com</span></div><div class="hdr"><b class="lg">FLAME</b><span class="navs"><em>Men's</em><em>Women</em><em>The Vault</em><em>Track Order</em></span></div><div class="hero"><span class="hl">Summer Sale 30% Off</span><span class="hb">Shop Now</span></div></div><div class="body"><span class="dom">flamepakistan.com</span><span class="what">Streetwear brand selling oversized tees, hoodies and sneakers across Pakistan.</span><div class="row"><span class="tag shopify">Shopify</span><span class="go">Visit ↗</span></div></div></a></li>
+    <li class="site" data-p="custom"><a data-tilt href="https://picnicajman.com" target="_blank" rel="noopener"><div class="art" style="--h:10"><div class="bar"><i></i><i></i><i></i><span class="url">picnicajman.com</span></div><div class="hdr"><b class="lg">Picnic Restaurant</b><span class="navs"><em>Favourites</em><em>Menu</em><em>Steak</em><em>Visit Us</em></span></div><div class="hero"><span class="hl">Good food. Good mood.</span><span class="hb">Call Now</span></div></div><div class="body"><span class="dom">picnicajman.com</span><span class="what">Restaurant in Ajman: oven-fresh pizzas, 100% beef burgers, steaks, shawarma and fresh juices.</span><div class="row"><span class="tag custom">Custom</span><span class="go">Visit ↗</span></div></div></a></li>
+    <li class="site" data-p="wp"><a data-tilt href="https://amfs.ae" target="_blank" rel="noopener"><div class="art" style="--h:210"><div class="bar"><i></i><i></i><i></i><span class="url">amfs.ae</span></div><div class="hdr"><b class="lg">AMFS</b><span class="navs"><em>Home</em><em>Services</em><em>Projects</em><em>About</em><em>Contact</em></span></div><div class="hero"><span class="hl">Creating Landmarks, Inspiring Living</span><span class="hb">Get in touch</span></div></div><div class="body"><span class="dom">amfs.ae</span><span class="what">Building contractor in Dubai: high-rise towers and commercial complexes.</span><div class="row"><span class="tag wp">WordPress</span><span class="go">Visit ↗</span></div></div></a></li>
   </ul>
 </section>
 </div>
